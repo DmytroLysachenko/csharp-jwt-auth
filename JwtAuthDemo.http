@@ -1,0 +1,13 @@
+@JwtAuthDemo_HostAddress = http://localhost:5204
+
+POST {{JwtAuthDemo_HostAddress}}/api/user/login
+Accept: application/json
+Content-Type: application/json
+
+{
+    "name":"Test",
+    "password":"Password123"
+}
+
+
+###
